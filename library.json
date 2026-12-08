@@ -11,7 +11,7 @@
       "-Isrc/Application",
       "-Isrc/Secrets"
     ]
-  }
+  },
   "dependencies": [
     {
       "name": "ArduinoJson",
