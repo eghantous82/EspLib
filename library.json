@@ -1,6 +1,17 @@
 {
   "name": "EspLib",
   "version": "1.0.0",
+  "frameworks": "arduino",
+  "platforms": ["espressif8266", "espressif32"],
+  "build": {
+    "srcDir": "src",
+    "includeDir": "src",
+    "flags": [
+      "-Isrc/Api",
+      "-Isrc/Application",
+      "-Isrc/Secrets"
+    ]
+  }
   "dependencies": [
     {
       "name": "ArduinoJson",
