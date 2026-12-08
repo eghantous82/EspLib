@@ -1,9 +1,4 @@
 #pragma once
-#ifdef _WIN32
-#else
-#include <Adafruit_GFX.h>
-#endif
-
 #include <vector>
 #include <time.h>
 #include "Api/src/MarketApi.h"
