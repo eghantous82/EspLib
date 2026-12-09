@@ -1,12 +1,12 @@
 #pragma once
 #include <vector>
 #include <time.h>
-#include "Api/src/MarketApi.h"
-#include "Api/src/BlynkApi.h"
-#include "Api/src/MlbApi.h"
-#include "Api/src/NhlApi.h"
-#include "Secrets/src/Secrets.h"
-#include "Api/src/GoogleScriptApi.h"
+#include "MarketApi.h"
+#include "BlynkApi.h"
+#include "MlbApi.h"
+#include "NhlApi.h"
+#include "Secrets.h"
+#include "GoogleScriptApi.h"
 
 class Application {
 public:
