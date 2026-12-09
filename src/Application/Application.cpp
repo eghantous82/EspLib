@@ -8,7 +8,6 @@
 const int FONT_HEIGHT = 20;
 #ifdef ARDUINO
 #define printString print
-#include <GxEPD2_BW.h>
 #endif
 
 bool Application::shouldUpdateMlb() {
