@@ -5,7 +5,7 @@ const char* ssid = "Snoopy";
 const char* password = "Whatsthat43";
 
 // Static IP configuration
-IPAddress local_IP(0, 0, 0, 0);     // Desired static IP
+IPAddress local_IP(LOCAL_IP_OCTETS);     // Desired static IP
 IPAddress gateway(192, 168, 2, 1);        // Your router's gateway
 IPAddress subnet(255, 255, 255, 0);       // Subnet mask
 IPAddress dns1(8, 8, 8, 8);               // Primary DNS (Google)
