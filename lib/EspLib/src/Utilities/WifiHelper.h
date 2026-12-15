@@ -1,8 +1,13 @@
 #pragma once
+#include <IPAddress.h>
+#ifdef ESP8266
 #include <ESP8266WiFi.h>
+#elif defined(ESP32)
+#include <WiFi.h>
+#endif
 
-const char* ssid = "Snoopy";
-const char* password = "Whatsthat43";
+const char* ssid = "Secret";
+const char* password = "Secret";
 
 // Static IP configuration
 IPAddress local_IP(LOCAL_IP_OCTETS);     // Desired static IP

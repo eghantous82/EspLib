@@ -3,7 +3,7 @@
 #include <sstream>
 #include <iostream>
 #ifdef _WIN32
-#include <windows.h>
+#include <windows.h> 
 #endif
 
 // Helper function for libcurl to write response data to a std::string
